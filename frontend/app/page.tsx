@@ -1,1 +1,85 @@
-"use client";import Link from"next/link";import{Droplets,ShieldCheck,BookOpen,Activity,ArrowRight}from"lucide-react";import ModuleCards from"@/components/ModuleCards";import ImageCarousel from"@/components/ImageCarousel";import{useLanguage}from"@/context/LanguageContext";export default function Home(){const{t}=useLanguage();return <><section className="hero edge"><div className="wrap grid min-h-[600px] items-center gap-8 py-16 lg:grid-cols-[1.1fr_.9fr]"><div><p className="eyebrow">SAFE WATER • PRACTICAL KNOWLEDGE • HEALTHIER COMMUNITIES</p><h1 className="mt-6 max-w-2xl text-5xl font-black leading-tight text-[#123f58] md:text-6xl">{t("hero")}</h1><p className="mt-5 text-xl font-bold leading-relaxed text-teal-800">{t("subtitle")}</p><p className="mt-5 max-w-xl text-base leading-8 text-slate-600">{t("intro")}</p><div className="mt-8 flex flex-wrap gap-3"><Link href="/about" className="btn">{t("explore")} <ArrowRight size={17}/></Link><Link href="/register" className="outline">Request trainee access</Link></div><div className="mt-9 flex flex-wrap gap-6 text-xs font-bold text-slate-500"><span className="flex items-center gap-2"><ShieldCheck size={16} className="text-teal-700"/> WASH awareness</span><span className="flex items-center gap-2"><BookOpen size={16} className="text-teal-700"/> Practical learning</span></div></div><div className="relative mx-auto grid h-[350px] w-[350px] place-items-center md:h-[430px] md:w-[430px]"><div className="absolute inset-3 rounded-full border border-cyan-200"/><div className="absolute inset-12 rounded-full border border-cyan-200"/><div className="water relative"><svg viewBox="0 0 240 300" className="h-72 w-60 md:h-80 md:w-64"><defs><linearGradient id="drop" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#58d0d1"/><stop offset="1" stopColor="#08717c"/></linearGradient></defs><path d="M120 8C92 55 27 130 27 194a93 93 0 0 0 186 0C213 130 148 55 120 8Z" fill="url(#drop)"/><path d="M78 170c8-29 25-50 43-68" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" opacity=".5"/><path d="m98 195 15 15 31-35" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round"/></svg></div><div className="absolute bottom-2 right-0 rounded-xl bg-white p-4 shadow-xl"><b className="text-xs">WATER QUALITY • WASH</b><p className="mt-1 text-[10px] text-slate-500">Knowledge for healthier communities</p></div></div></div></section><section className="wrap py-20"><div className="mx-auto mb-10 max-w-2xl text-center"><p className="eyebrow">THE LEARNING PATHWAY</p><h2 className="mt-3 text-3xl font-black">{t("modules")}</h2><p className="mt-3 text-sm leading-7 text-slate-500">A practical introduction to household water-treatment options.</p></div><ModuleCards/></section><section className="bg-[#eaf6f7] py-16"><div className="wrap grid gap-5 md:grid-cols-3">{[[Activity,"Practical methods","Explore treatment options, operation and safe storage."],[ShieldCheck,"Safety first","Reinforce verification, hygiene and public-health guidance."],[Droplets,"Community-centred","Connect technical learning with household practice."]].map(([I,a,b]:any)=><div className="rounded-2xl bg-white p-7" key={a}><I className="text-teal-700" size={27}/><h3 className="mt-4 font-bold">{a}</h3><p className="mt-2 text-sm leading-6 text-slate-500">{b}</p></div>)}</div></section><ImageCarousel/></>}
+"use client";
+
+import Link from "next/link";
+import { Droplets, ShieldCheck, BookOpen, Activity, ArrowRight, Sparkles } from "lucide-react";
+import ModuleCards from "@/components/ModuleCards";
+import ImageCarousel from "@/components/ImageCarousel";
+import { useLanguage } from "@/context/LanguageContext";
+
+export default function Home() {
+  const { t } = useLanguage();
+
+  return (
+    <>
+      <section className="hero relative overflow-hidden">
+        <div className="wrap grid min-h-[610px] items-center gap-12 py-16 lg:grid-cols-[1.08fr_.92fr] lg:py-20">
+          <div className="relative z-10 max-w-2xl">
+            <p className="eyebrow">SAFE WATER <span>•</span> PRACTICAL KNOWLEDGE <span>•</span> HEALTHIER COMMUNITIES</p>
+            <h1 className="mt-6 text-5xl font-black leading-[1.08] tracking-tight text-[#123f58] md:text-6xl xl:text-[4.35rem]">
+              {t("hero")}
+            </h1>
+            <p className="mt-6 max-w-xl text-lg font-bold leading-relaxed text-teal-800 md:text-xl">{t("subtitle")}</p>
+            <p className="mt-4 max-w-xl text-base leading-8 text-slate-600">{t("intro")}</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link href="/about" className="btn">{t("explore")} <ArrowRight size={17} /></Link>
+              <Link href="/register" className="outline">Request trainee access</Link>
+            </div>
+            <div className="mt-9 flex flex-wrap gap-x-7 gap-y-3 text-xs font-bold text-slate-500">
+              <span className="flex items-center gap-2"><ShieldCheck size={16} className="text-teal-700" /> WASH awareness</span>
+              <span className="flex items-center gap-2"><BookOpen size={16} className="text-teal-700" /> Practical learning</span>
+              <span className="flex items-center gap-2"><Sparkles size={16} className="text-teal-700" /> Community impact</span>
+            </div>
+          </div>
+
+          <div className="hero-visual relative mx-auto flex w-full max-w-[500px] items-center justify-center">
+            <div className="hero-orbit hero-orbit-one" />
+            <div className="hero-orbit hero-orbit-two" />
+            <div className="hero-photo-frame">
+              <img src="/images/field-action.jpg" alt="Community water quality and WASH field activity" className="hero-photo" />
+              <div className="hero-photo-shade" />
+              <div className="hero-photo-label">
+                <span className="grid h-11 w-11 place-items-center rounded-xl bg-teal-700 text-white"><Droplets size={23} /></span>
+                <span><b>WATER QUALITY • WASH</b><small>Knowledge for healthier communities</small></span>
+              </div>
+            </div>
+            <div className="hero-stat"><span className="stat-icon"><Activity size={18} /></span><span><b>Learn • Practice • Protect</b><small>Household water treatment</small></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="wrap py-20 md:py-24">
+        <div className="section-heading mx-auto mb-12 max-w-2xl text-center">
+          <p className="eyebrow">THE LEARNING PATHWAY</p>
+          <h2 className="mt-3 text-3xl font-black tracking-tight text-[#173b50] md:text-4xl">{t("modules")}</h2>
+          <p className="mt-4 text-sm leading-7 text-slate-500 md:text-base">Explore four practical household water-treatment modules, with clear learning goals and visual demonstrations.</p>
+        </div>
+        <ModuleCards />
+      </section>
+
+      <section className="feature-band py-16 md:py-20">
+        <div className="wrap">
+          <div className="mb-9 max-w-2xl">
+            <p className="eyebrow">OUR APPROACH</p>
+            <h2 className="mt-3 text-3xl font-black tracking-tight text-[#173b50]">Knowledge that supports safer water</h2>
+            <p className="mt-3 text-sm leading-7 text-slate-600">A learning experience connecting sound water-treatment principles with household practice and community WASH priorities.</p>
+          </div>
+          <div className="grid gap-5 md:grid-cols-3">
+            {[
+              [Activity, "Practical methods", "Understand treatment options, correct operation and safe water storage."],
+              [ShieldCheck, "Safety first", "Emphasize hygiene, water-quality verification and responsible practice."],
+              [Droplets, "Community-centred", "Connect technical learning with household needs and healthier communities."]
+            ].map(([Icon, title, description]: any) => (
+              <article className="feature-card" key={title}>
+                <span className="feature-icon"><Icon size={25} /></span>
+                <h3 className="mt-5 text-lg font-extrabold text-[#173b50]">{title}</h3>
+                <p className="mt-2 text-sm leading-7 text-slate-500">{description}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <ImageCarousel />
+    </>
+  );
+}
