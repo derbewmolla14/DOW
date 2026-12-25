@@ -54,3 +54,31 @@ body { margin: 0; background: #f8fbfc; color: #173244; font-family: Arial, Helve
 .showcase-dot { width: 8px; height: 8px; border-radius: 99px; background: #c7d7da; transition: all .2s ease; }
 .showcase-dot-active { width: 26px; background: #08717c; }
 @media (max-width: 640px) { .wrap { width: min(100% - 28px, 1160px); } .hero-visual { min-height: 340px; } .hero-photo-frame { height: 300px; } .hero-stat { right: -2px; bottom: 0; } .module-image-wrap { height: 190px; } .showcase-control { width: 36px; height: 36px; } }
+
+/* Homepage spacing and responsive visual polish */
+.hero { min-height: 590px; }
+.hero-layout { min-height: 590px; grid-template-columns: minmax(0, 1.04fr) minmax(360px, .96fr); }
+.hero-copy { min-width: 0; padding-block: 18px; }
+.hero-copy h1 { overflow-wrap: anywhere; }
+.hero-visual { min-height: 470px; isolation: isolate; }
+.hero-orbit { z-index: -1; pointer-events: none; }
+.hero-photo-frame { z-index: 1; }
+.hero-stat { z-index: 2; }
+.learning-section { position: relative; clear: both; isolation: isolate; }
+.module-card { min-width: 0; }
+.module-image-wrap { display: block; }
+.module-image { object-position: center; }
+@media (max-width: 1023px) {
+  .hero-layout { min-height: auto; grid-template-columns: minmax(0, 1fr); }
+  .hero-copy { max-width: 760px; }
+  .hero-visual { min-height: 390px; }
+}
+@media (max-width: 640px) {
+  .hero { min-height: auto; }
+  .hero-layout { gap: 24px; padding-top: 56px; padding-bottom: 42px; }
+  .hero-copy h1 { font-size: clamp(2.7rem, 12vw, 4rem); line-height: 1.05; }
+  .hero-visual { min-height: 330px; }
+  .hero-photo-frame { width: min(82%, 340px); height: 285px; }
+  .hero-stat { right: 0; bottom: 0; max-width: 230px; }
+  .learning-section { padding-top: 56px; }
+}
