@@ -14,7 +14,7 @@ try {
     await User.create({ fullName: process.env.ADMIN_FULL_NAME || "Wollo University Administrator", email, passwordHash: await bcrypt.hash(password, 12), role: "admin", status: "approved", mustChangePassword: false });
     console.log("Initial administrator created:", email);
   } else {
-    if (existing.role !== "admin") { existing.role = "admin"; existing.status = "approved"; await existing.save(); }
+    if (existing.role !== "admin" || existing.status !== "approved") { existing.role = "admin"; existing.status = "approved"; existing.mustChangePassword = false; await existing.save(); }
     console.log("Administrator already exists:", email);
   }
 } catch (error) {
