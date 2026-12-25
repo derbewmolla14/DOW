@@ -1,0 +1,1 @@
+Place approved photographs here: biosand.jpg, ceramic.jpg, sodis.jpg, field-action.jpg. The landing page uses designed fallback artwork until the real images are added. Confirm image permissions before publishing.
