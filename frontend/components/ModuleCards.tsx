@@ -7,10 +7,10 @@ import { useAuth } from "@/context/AuthContext";
 import { useLanguage } from "@/context/LanguageContext";
 
 const items = [
-  { slug: "biosand-filtration", title: "Biosand Filtration", am: "ባዮሳንድ ማጣሪያ", desc: "Slow-sand household treatment, filter operation and safe maintenance.", image: "/images/biosand.jpg", alt: "Biosand household water filter", Icon: Filter },
-  { slug: "ceramic-filters", title: "Ceramic Filters", am: "ሴራሚክ ማጣሪያ", desc: "Porous ceramic filtration, cleaning practices and hygienic storage.", image: "/images/ceramic.jpg", alt: "Ceramic household water filter", Icon: Droplets },
-  { slug: "sodis", title: "SODIS – Solar Disinfection", am: "የፀሐይ ብርሃን ማጽጃ", desc: "Solar disinfection principles, suitable conditions and safe handling.", image: "/images/sodis.jpg", alt: "Solar water disinfection using sunlight", Icon: Sun },
-  { slug: "chlorination", title: "Chlorination", am: "የክሎሪን አጠቃቀም", desc: "Disinfection principles, contact time and residual verification.", image: "/images/field-action.jpg", alt: "Community water quality field activity", Icon: ShieldCheck }
+  { slug: "biosand-filtration", title: "Biosand Filtration", am: "ባዮሳንድ ማጣሪያ", desc: "Slow-sand household treatment, filter operation and safe maintenance.", image: "/images/biosand.svg", alt: "Biosand household water filter", Icon: Filter },
+  { slug: "ceramic-filters", title: "Ceramic Filters", am: "ሴራሚክ ማጣሪያ", desc: "Porous ceramic filtration, cleaning practices and hygienic storage.", image: "/images/ceramic.svg", alt: "Ceramic household water filter", Icon: Droplets },
+  { slug: "sodis", title: "SODIS – Solar Disinfection", am: "የፀሐይ ብርሃን ማጽጃ", desc: "Solar disinfection principles, suitable conditions and safe handling.", image: "/images/sodis.svg", alt: "Solar water disinfection using sunlight", Icon: Sun },
+  { slug: "chlorination", title: "Chlorination", am: "የክሎሪን አጠቃቀም", desc: "Disinfection principles, contact time and residual verification.", image: "/images/field-action.svg", alt: "Community water quality field activity", Icon: ShieldCheck }
 ];
 
 export default function ModuleCards() {
