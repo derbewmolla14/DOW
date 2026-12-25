@@ -5,10 +5,10 @@ import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const slides = [
-  { title: "Biosand filtration", sub: "Household filter demonstration", tag: "BIOSAND", src: "/images/biosand.jpg", alt: "Biosand household filtration system" },
-  { title: "Ceramic filters", sub: "Point-of-use water treatment", tag: "CERAMIC", src: "/images/ceramic.jpg", alt: "Ceramic household water filter" },
-  { title: "Solar disinfection", sub: "SODIS learning activity", tag: "SODIS", src: "/images/sodis.jpg", alt: "Solar disinfection water bottles in sunlight" },
-  { title: "Field action", sub: "Community WASH practice", tag: "FIELD PRACTICE", src: "/images/field-action.jpg", alt: "Community water and sanitation field activity" }
+  { title: "Biosand filtration", sub: "Household filter demonstration", tag: "BIOSAND", src: "/images/biosand.svg", alt: "Biosand household filtration system" },
+  { title: "Ceramic filters", sub: "Point-of-use water treatment", tag: "CERAMIC", src: "/images/ceramic.svg", alt: "Ceramic household water filter" },
+  { title: "Solar disinfection", sub: "SODIS learning activity", tag: "SODIS", src: "/images/sodis.svg", alt: "Solar disinfection water bottles in sunlight" },
+  { title: "Field action", sub: "Community WASH practice", tag: "FIELD PRACTICE", src: "/images/field-action.svg", alt: "Community water and sanitation field activity" }
 ];
 
 export default function ImageCarousel() {
